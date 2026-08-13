@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconBarbell, IconDumbbell } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,8 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/training-loggen', label: { de: 'Training loggen', en: 'Log workout' }, icon: IconBarbell, description: 'Übung wählen und Sätze loggen' },
+  { path: '/intents/neue-uebung', label: { de: 'Neue Übung', en: 'New exercise' }, icon: IconDumbbell, description: 'Übung anlegen und direkt trainieren' },
   // </custom:intents>
 ];
 
@@ -52,4 +55,4 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;

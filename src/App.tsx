@@ -15,6 +15,8 @@ import UebungenDetailPage from '@/pages/UebungenDetailPage';
 import TrainingseintraegePage from '@/pages/TrainingseintraegePage';
 import TrainingseintraegeDetailPage from '@/pages/TrainingseintraegeDetailPage';
 // <custom:imports>
+const TrainingLoggenPage = lazy(() => import('@/pages/intents/TrainingLoggenPage'));
+const NeueUebungPage = lazy(() => import('@/pages/intents/NeueUebungPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -61,6 +63,8 @@ export default function App() {
                 <Route path="admin" element={<AdminPage />} />
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 {/* <custom:routes> */}
+                <Route path="intents/training-loggen" element={<Suspense fallback={null}><TrainingLoggenPage /></Suspense>} />
+                <Route path="intents/neue-uebung" element={<Suspense fallback={null}><NeueUebungPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
