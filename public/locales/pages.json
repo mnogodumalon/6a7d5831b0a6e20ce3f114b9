@@ -1,0 +1,34 @@
+{
+  "pages": {
+    "en": {
+      "Alle Sätze für diesen Filter angezeigt.": "All sets for this filter shown.",
+      "Bearbeiten": "Edit",
+      "Datum": "Date",
+      "Einträge gesamt": "Total Entries",
+      "Einträge — {0}": "Entries — {0}",
+      "Erfasse deinen ersten Satz und beginne dein Tracking.": "Log your first set and start tracking.",
+      "Ersten Satz erfassen": "Log First Set",
+      "Heute: {0} — {1} Sätze.": "Today: {0} — {1} sets.",
+      "Letzte Trainingseinträge": "Recent Workout Entries",
+      "Muskelgruppe": "Muscle Group",
+      "Noch kein Training diese Woche — leg los!": "No workout yet this week — get started!",
+      "Noch keine Einträge — erfasse deinen ersten Satz!": "No entries yet — log your first set!",
+      "Noch keine Trainingseinträge": "No Workout Entries Yet",
+      "Noch keine Übungen — lege zuerst Übungen an.": "No exercises yet — create exercises first.",
+      "Satz erfassen": "Log Set",
+      "Sätze diese Woche": "Sets This Week",
+      "Sätze nach Muskelgruppe": "Sets by Muscle Group",
+      "Trainingseinträge pro Woche": "Workout Entries per Week",
+      "Trainingstage": "Training Days",
+      "Unbekannte Übung": "Unknown Exercise",
+      "{0} Sätze diese Woche — heute noch nichts eingetragen.": "{0} sets this week — nothing logged today.",
+      "Ø Gewicht": "Avg. Weight",
+      "Ø Gewicht nach Übung (kg)": "Avg. Weight by Exercise (kg)",
+      "Übung": "Exercise",
+      "Übung anlegen": "Create Exercise",
+      "Übungen im Katalog": "Exercises in Catalog",
+      "Übungskatalog nach Muskelgruppe": "Exercise Catalog by Muscle Group"
+    }
+  },
+  "v": 1
+}

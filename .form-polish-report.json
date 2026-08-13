@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity (Name, Muskelgruppe, Beschreibung). Keine numerischen Felder, keine applookup-Ketten, keine berechenbaren Abhängigkeiten. Datenerfassung ohne Arithmetik."
+    },
+    "Trainingseinträge": {
+      "placeholders_set": 7,
+      "defaults_keys": [
+        "datum",
+        "satznummer"
+      ],
+      "computed_keys": [],
+      "reason": "Messdaten-Entity für Trainingsprotokoll. Einzelnes Datum (kein Paar für Dauer), vier freie numerische Eingaben (Satz, Gewicht, Wiederholungen, RPE) ohne mathematische Abhängigkeit. Trainingsvolumen-Berechnung wäre theoretisch möglich, ist aber eher reporting-affin (abhängig von Anzahl der Sätze, die der User nicht im Voraus weiß). Defaults: heute+Uhrzeit für Datum, Satznummer=1."
+    }
+  }
+}
