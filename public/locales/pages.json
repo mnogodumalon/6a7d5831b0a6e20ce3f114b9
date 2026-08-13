@@ -1,0 +1,36 @@
+{
+  "pages": {
+    "en": {
+      "Bearbeiten": "Edit",
+      "Diese Woche": "This Week",
+      "Eintrag": "Entry",
+      "Einträge": "Entries",
+      "Heute: {0} — {1} {2} geloggt.": "Today: {0} — {1} {2} logged.",
+      "Letzte Einträge": "Recent Entries",
+      "Muskelgruppe": "Muscle Group",
+      "Noch kein Training diese Woche. Leg los!": "No workout this week yet. Get started!",
+      "Noch kein Training geloggt. Starte deinen ersten Satz!": "No workout logged yet. Start your first set!",
+      "Satz": "Set",
+      "Satz duplizieren": "Duplicate Set",
+      "Satz geloggt": "Set Logged",
+      "Satz loggen": "Log Set",
+      "Sätze": "Sets",
+      "Sätze bearbeiten": "Edit Sets",
+      "Sätze pro Muskelgruppe": "Sets per Muscle Group",
+      "Trainingsset": "Training Set",
+      "Unbekannte Übung": "Unknown Exercise",
+      "Volumen (kg)": "Volume (kg)",
+      "{0} Trainingstage diese Woche — weiter so!": "{0} training days this week — keep it up!",
+      "{0} {1} ohne Übung — bitte ergänzen.": "{0} {1} without exercise — please add one.",
+      "{0} — aktualisiert": "{0} — updated",
+      "{0} — dupliziert": "{0} — duplicated",
+      "{0} — verschoben": "{0} — moved",
+      "Übung": "Exercise",
+      "Übung angelegt": "Exercise Created",
+      "Übung anlegen": "Create Exercise",
+      "Übungen": "Exercises",
+      "Übungen gesamt": "Total Exercises"
+    }
+  },
+  "v": 1
+}

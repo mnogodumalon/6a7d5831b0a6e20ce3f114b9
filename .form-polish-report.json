@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": ["muskelgruppe"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity (Katalog), keine Number-Felder, keine Applookups mit Preis-Targets, keine berechenbaren Beziehungen."
+    },
+    "Trainingseinträge": {
+      "placeholders_set": 7,
+      "defaults_keys": ["datum", "satznummer"],
+      "computed_keys": [],
+      "reason": "Trainings-Log ohne Kostenberechnung — reine Datenerfassung (Gewicht, Wiederholungen, RPE). Volumen-Kennzahl ist Analysen-Metrik (Dashboard), nicht Form-relevant."
+    }
+  }
+}
