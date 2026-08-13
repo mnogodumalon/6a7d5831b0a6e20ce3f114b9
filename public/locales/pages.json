@@ -1,0 +1,40 @@
+{
+  "pages": {
+    "en": {
+      "+{0} weitere Einträge in der Übersicht": "+{0} more entries in overview",
+      "Aktive Übungen": "Active Exercises",
+      "Bearbeiten": "Edit",
+      "Diese Woche": "This Week",
+      "Diese Woche {0}× trainiert — {1}.": "Trained {0}× this week — {1}.",
+      "Diesen Trainings­eintrag wirklich löschen?": "Really delete this workout entry?",
+      "Eintrag": "Entry",
+      "Eintrag löschen": "Delete Entry",
+      "Erste Einheit aufzeichnen": "Record First Session",
+      "Heute trainiert: {0}. Weiter so!": "Trained today: {0}. Keep it up!",
+      "Heute {0} Sätze": "Today {0} Sets",
+      "Letzte Einheiten": "Recent Sessions",
+      "Loslegen": "Get Started",
+      "Löschen": "Delete",
+      "Muskelgruppe": "Muscle Group",
+      "Noch kein Training diese Woche — Zeit loszulegen!": "No workout yet this week — time to get started!",
+      "Noch keine Einträge — starte dein erstes Training!": "No entries yet — start your first workout!",
+      "Noch keine Trainingseinträge": "No Workout Entries Yet",
+      "Richte dein Training ein — leg los mit der ersten Einheit!": "Set up your workout — get started with your first session!",
+      "Satz {0}": "Set {0}",
+      "Super Leistung!": "Great Performance!",
+      "Training aufzeichnen": "Log Workout",
+      "Trainingseintraege": "Workout Entries",
+      "Trainingslog": "Workout Log",
+      "Unbekannte Übung": "Unknown Exercise",
+      "Volumen (kg)": "Volume (kg)",
+      "Volumen nach Muskelgruppe": "Volume by Muscle Group",
+      "Wdh.": "Reps",
+      "Zeichne deine erste Einheit auf und verfolge deinen Fortschritt.": "Record your first session and track your progress.",
+      "{0} — gelöscht": "{0} — Deleted",
+      "· Satz": "· Set",
+      "Übung hinzufügen": "Add Exercise",
+      "Übungen gesamt": "Total Exercises"
+    }
+  },
+  "v": 1
+}

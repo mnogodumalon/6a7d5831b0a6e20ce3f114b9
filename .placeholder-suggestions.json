@@ -1,0 +1,16 @@
+{
+  "UebungenDialog.tsx": {
+    "name": "z. B. Bankdrücken",
+    "muskelgruppe": "Muskelgruppe wählen",
+    "beschreibung": "Bewegungsabläufe, Variationen, Tipps..."
+  },
+  "TrainingseintraegeDialog.tsx": {
+    "datum": "Wann trainierst du?",
+    "uebung": "Welche Übung?",
+    "satznummer": "z. B. 1",
+    "gewicht_kg": "z. B. 80",
+    "wiederholungen": "z. B. 10",
+    "rpe": "Wie anstrengend?",
+    "notiz": "Verletzung, Form, Gefühl, Besonderheiten..."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne Preis-, Mengen- oder Datumsfelder. Keine Berechnung sinnvoll."
+    },
+    "Trainingseinträge": {
+      "placeholders_set": 7,
+      "defaults_keys": ["datum", "satznummer"],
+      "computed_keys": ["_volumen_kg"],
+      "reason": "Trainingslog mit Gewicht × Wiederholungen × Satznummer als virtuelles Volumen-Feld für Live-Feedback beim Trainieren."
+    }
+  }
+}
