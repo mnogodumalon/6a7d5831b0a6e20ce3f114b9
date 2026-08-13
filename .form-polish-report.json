@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": ["muskelgruppe"],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten-Entity (Name, Kategorie, Beschreibung). Keine Number-Felder, keine berechnbaren Größen. Default auf häufigste Muskelgruppe (Brust) setzt sinnvollen Start."
+    },
+    "Trainingseinträge": {
+      "placeholders_set": 7,
+      "defaults_keys": ["datum", "satznummer"],
+      "computed_keys": ["_trainingsvolumen"],
+      "reason": "Workout-Log mit Datum, Übung (Applookup), Gewicht, Wiederholungen, RPE. Trainingsvolumen = Gewicht × Wiederholungen (ARCHETYP-2 Produkt). Datum defaultet auf heute mit Uhrzeit, Satznummer auf 1."
+    }
+  }
+}

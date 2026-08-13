@@ -1,0 +1,33 @@
+{
+  "pages": {
+    "en": {
+      "Bearbeiten": "Edit",
+      "Bereit für das nächste Training?": "Ready for your next workout?",
+      "Erste Übung anlegen": "Create first exercise",
+      "Gesamtgewicht (kg)": "Total weight (kg)",
+      "Heute": "Today",
+      "Heute: {0} – {1} Sätze": "Today: {0} – {1} sets",
+      "Keine Übungen vorhanden": "No exercises available",
+      "Lege zuerst deine Übungen an, dann kannst du Trainingseinträge erfassen.": "Create your exercises first, then you can log workout entries.",
+      "Letzte 7 Tage": "Last 7 days",
+      "Letzte Trainings": "Recent workouts",
+      "Letztes Training: {0}": "Last workout: {0}",
+      "Noch keine Trainingseinträge – starte dein erstes Training!": "No workout entries yet – start your first workout!",
+      "Noch keine Übungen angelegt": "No exercises created yet",
+      "Richte dein FitTrack ein und starte dein erstes Training!": "Set up your FitTrack and start your first workout!",
+      "Starte dein erstes Training!": "Start your first workout!",
+      "Sätze pro Muskelgruppe": "Sets per muscle group",
+      "Training": "Workout",
+      "Training erfassen": "Log workout",
+      "Training erfasst": "Workout logged",
+      "Trainingseinträge über Zeit": "Workout entries over time",
+      "Trainingstage": "Training days",
+      "Unbekannte Übung": "Unknown exercise",
+      "gespeichert": "saved",
+      "Übung angelegt": "Exercise created",
+      "Übung anlegen": "Create exercise",
+      "Übungen": "Exercises"
+    }
+  },
+  "v": 1
+}
