@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "Übungen": {
+      "placeholders_set": 3,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten — Name, Muskelgruppe (Kategorisierung), optionale Beschreibung. Keine numerischen Felder, keine Daten-Paare, keine applookup-Ketten. Nichts berechenbar."
+    },
+    "Trainingseinträge": {
+      "placeholders_set": 7,
+      "defaults_keys": ["datum", "satznummer", "gewicht_kg", "wiederholungen"],
+      "computed_keys": ["_satz_volumen"],
+      "reason": "Workout-Log mit Trainingsdatum (heute mit Zeit), Satz-Nummer (Standard: 1), Gewicht und Wiederholungen (sinnvolle Defaults 20kg, 10 Wiederholungen). Virtueller Computed-Key _satz_volumen zeigt Trainingsvolumen (Gewicht × Wiederholungen) als Übersicht — hilft dem User, sein Volumen pro Satz zu erfassen."
+    }
+  }
+}

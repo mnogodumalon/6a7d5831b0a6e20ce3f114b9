@@ -1,0 +1,43 @@
+{
+  "pages": {
+    "en": {
+      " · Satz {0}": " · Set {0}",
+      "Bearbeiten": "Edit",
+      "Datum": "Date",
+      "Diese Woche": "This Week",
+      "Diese Woche {0} Übungen trainiert — weiter so!": "This week you trained {0} exercises — keep it up!",
+      "Eintrag +": "Entry +",
+      "Eintrag aktualisiert": "Entry Updated",
+      "Eintrag gespeichert": "Entry Saved",
+      "Erste Übung anlegen": "Create First Exercise",
+      "Heute Sätze": "Today's Sets",
+      "Heute: {0} — {1} Sätze absolviert": "Today: {0} — {1} Sets Completed",
+      "Lege zuerst deine Übungen an, dann kannst du dein Training tracken.": "Create your exercises first, then you can track your workout.",
+      "Letzte 7 Tage": "Last 7 Days",
+      "Monat": "Month",
+      "Muskelgruppe": "Muscle Group",
+      "Noch kein Training diese Woche — los geht's!": "No workout yet this week — let's go!",
+      "Noch keine Einträge in den letzten 7 Tagen": "No entries in the last 7 days",
+      "Noch keine Übungen angelegt": "No exercises created yet",
+      "Richte dein Training ein": "Set Up Your Workout",
+      "Sätze nach Anstrengungsgrad (RPE)": "Sets by Effort Level (RPE)",
+      "Sätze pro Muskelgruppe": "Sets per Muscle Group",
+      "Sätze — {0}": "Sets — {0}",
+      "Training eintragen": "Log Workout",
+      "Trainingseinheiten pro Woche": "Workout Sessions per Week",
+      "Trainingseintrag": "Workout Entry",
+      "Trainingsvolumen pro Monat (kg)": "Training Volume per Month (kg)",
+      "Unbekannte Übung": "Unknown Exercise",
+      "Volumen": "Volume",
+      "Volumen heute (kg)": "Volume Today (kg)",
+      "{0} kg × {1} Wdh.": "{0} kg × {1} Reps",
+      "{0} — Eintrag gelöscht": "{0} — Entry Deleted",
+      "Übung": "Exercise",
+      "Übung aktualisiert": "Exercise Updated",
+      "Übung anlegen": "Create Exercise",
+      "Übung gespeichert": "Exercise Saved",
+      "Übungen diese Woche": "Exercises This Week"
+    }
+  },
+  "v": 1
+}
